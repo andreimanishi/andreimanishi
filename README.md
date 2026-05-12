@@ -1,7 +1,5 @@
 # About Me
-- I'm a frontend developer from Japan🇯🇵
-- I started programming in November 2019  
-- My favorite frameworks are Flutter and Next.js
+- I am a design engineer based in Japan
 
 ## Languages
 [![My Skills](https://skillicons.dev/icons?i=ts,dart,kotlin,swift,python,html,css,php)](https://skillicons.dev)
